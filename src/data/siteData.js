@@ -1,28 +1,28 @@
 export const personalInfo = {
-    name: "Muhammad Ismaeel",
-    role: "Web Developer & Web Designer",
+    name: "Muhammad Shehbaz",
+    role: "Graphic & Web Designer",
     avatar: "/images/my-avatar.png",
 };
-
+ 
 export const contacts = [
     {
         type: "email",
         label: "Email",
         icon: "mail-outline",
-        value: "m.ismaeel.developer@gmail.com",
+        value: "muhammadshehbazzafar@gmail.com",
     },
     {
         type: "phone",
         label: "Phone",
         icon: "phone-portrait-outline",
-        value: "+14068004593",
-        displayValue: "+1 (406) 800-4593",
+        value: "+923184716248",
+        displayValue: "+92 318 471 6248",
     },
     {
         type: "location",
         label: "Location",
         icon: "location-outline",
-        value: "Montana, USA",
+        value: "Sahiwal, Pakistan",
     },
 ];
 

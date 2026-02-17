@@ -2,7 +2,7 @@ import React, { useState, useMemo } from "react";
 import { projects } from "../data/siteData";
 import ProjectDetail from "./ProjectDetail";
 
-const filters = ["All", "Framer", "Wix", "Web development"];
+const filters = ["All", "Framer", "Wix", "Web development", "Graphic Design"];
 
 const Portfolio = () => {
   const [activeFilter, setActiveFilter] = useState("All");
